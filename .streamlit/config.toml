@@ -1,0 +1,30 @@
+[server]
+# Watching for code edits made every visit, and every refresh, wait about five seconds.
+# While changing the code, add:  --server.fileWatcherType auto
+fileWatcherType = "none"
+showEmailPrompt = false
+enableStaticServing = true   # serves static/inter.woff2, so no font is fetched from the internet
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#095ED9"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17202C"
+borderColor = "#D5DBE4"
+showWidgetBorder = true
+baseRadius = "10px"
+font = "Inter, 'Segoe UI', sans-serif"
+headingFont = "Inter, 'Segoe UI', sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#EEF1F5"
+borderColor = "#E1E5EB"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter.woff2"
+weight = "100 900"

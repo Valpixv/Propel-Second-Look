@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 130
+extend-exclude = [".venv", "berka_raw"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E731", "E501"]  # lambdas are reason templates on purpose; long f-strings build report tables

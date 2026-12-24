@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+data_half_shocks/
+results_half_shocks/
+models/*.parquet
+models/*.joblib
+.env
+berka_raw/
+.claude/

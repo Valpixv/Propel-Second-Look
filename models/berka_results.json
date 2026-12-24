@@ -1,0 +1,62 @@
+{
+  "loans_total": 682,
+  "loans_used": 598,
+  "bad_loans": 61,
+  "bad_rate": 0.102,
+  "auc_cash_flow_model": [
+    0.846,
+    0.695,
+    0.95
+  ],
+  "auc_application_only_payment_to_income": [
+    0.691,
+    0.537,
+    0.795
+  ],
+  "features": {
+    "avg_monthly_income": {
+      "auc_alone": 0.578,
+      "matches_assumed_direction": true
+    },
+    "income_variability": {
+      "auc_alone": 0.576,
+      "matches_assumed_direction": true
+    },
+    "months_expenses_over_income": {
+      "auc_alone": 0.579,
+      "matches_assumed_direction": true
+    },
+    "avg_monthly_net_cash_flow": {
+      "auc_alone": 0.57,
+      "matches_assumed_direction": true
+    },
+    "rent_to_income": {
+      "auc_alone": 0.577,
+      "matches_assumed_direction": false
+    },
+    "loan_payments_to_income": {
+      "auc_alone": null,
+      "matches_assumed_direction": null,
+      "note": "not testable: the same value for every loan (e.g. no earlier loans in the data)"
+    },
+    "overdraft_fees": {
+      "auc_alone": 0.669,
+      "matches_assumed_direction": true
+    },
+    "pct_days_negative": {
+      "auc_alone": 0.655,
+      "matches_assumed_direction": true
+    },
+    "min_balance": {
+      "auc_alone": 0.858,
+      "matches_assumed_direction": true
+    },
+    "avg_balance_before_payday": {
+      "auc_alone": 0.552,
+      "matches_assumed_direction": true
+    }
+  },
+  "directions_matching": 8,
+  "directions_testable": 9,
+  "note": "5-fold stratified CV repeated 10 times; [mean, 2.5th pct, 97.5th pct] of fold AUCs"
+}
